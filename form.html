@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaryans Group of Companies</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <header>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfI98Igcz3hpmhFEGH_YekUtrpbZfZ9YFTSw&s" alt="Company Logo" width="60" height="60" class="img-fluid">
+        <h2 class="m-0"><b>Aaryans Group of Companies</b></h2>
+      </div>
+      <nav class="mt-3 mt-md-0">
+        <a href="#" class="text-dark text-decoration-none mx-3 fw-semibold">Home</a>
+        <a href="#" class="text-dark text-decoration-none mx-3 fw-semibold">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <form id="myForm" action="/submit" method="POST" class="mx-auto p-4 shadow bg-white rounded" style="max-width: 500px; margin-top: 140px;">
+      <h3 class="text-center mb-2">Feedback Form</h3>
+      <p class="text-center text-muted mb-4">Fill out the feedback form for our reference</p>
+
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name">
+        <small id="nameError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Contact no.:</label>
+        <input type="text" class="form-control" id="mobileno" name="mobileno" placeholder="Enter your contact no.">
+        <small id="mobileError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email:</label>
+        <input type="email" class="form-control" id="email" name="email" placeholder="Email address">
+        <small id="emailError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address:</label>
+        <input type="text" class="form-control" id="address" name="address" placeholder="Enter your Address">
+        <small id="addressError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Gender:</label><br>
+        <input type="radio" name="gender" id="male" value="Male"> Male
+        <input type="radio" name="gender" id="female" value="Female"> Female
+        <input type="radio" name="gender" id="other" value="Other"> Other
+        <small id="genderError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">College name:</label>
+        <input type="text" class="form-control" id="collegename" name="collegename" placeholder="Enter your college name">
+        <small id="collegeError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Branch:</label>
+        <select id="branch" name="branch" class="form-select">
+          <option selected disabled>Choose Branch</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Mechanical">Mechanical</option>
+          <option value="Civil">Civil</option>
+        </select>
+        <small id="branchError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Role of Intern:</label>
+        <input type="text" class="form-control" id="role" name="role" placeholder="Enter your role">
+        <small id="roleError" class="error-text"></small>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Feedback:</label>
+        <input type="text" class="form-control" id="feedback" name="feedback" placeholder="How was your first day?">
+        <small id="feedbackError" class="error-text"></small>
+      </div>
+
+      <div class="d-grid">
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer text-center">
+    <p class="m-0">&copy; 2025 Aaryans Group of Companies.</p>
+    <p><b>Address</b>: Signature Villa, Seasons Rd, Shambhu Vihar Society, Aundh, Pune, Maharashtra 411007</p>
+    <p>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+      </svg>
+      info@aaryansgroup.org
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
